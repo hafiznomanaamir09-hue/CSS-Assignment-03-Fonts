@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Yesteryear&display=swap');
+h1 {
+    text-align: center;
+    color: darkblue;
+    text-decoration: underline;
+
+}
+.red {
+     font-family: "Cookie", cursive;
+}
+.blue {
+    font-family: "Fugaz One", sans-serif;
+}
+.green {
+    font-family: "Boldonse", system-ui;
+}
+footer {
+     font-family: "Fugaz One", sans-serif;
+}
